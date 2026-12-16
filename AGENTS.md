@@ -8,7 +8,7 @@ Free volleyball prediction game, fantasy-league style: users create private leag
 
 ## Rules
 
-- For any UI work, use `/impeccable` and follow `DESIGN.md`.
+- For every visual choice, follow [docs/design/README.md](docs/design/README.md). Mockups are phone only: adapt them to desktop with the same style. If a phone screen or state has no approved mockup, stop and ask.
 - When a task touches user input, authentication, uploads or personal data, use the `security-and-hardening` skill in both Plan and Act.
-- Before `/self-review`, run `/impeccable critique` and `/impeccable audit` on the changed screens.
+- Before `/self-review`, check the changed screens against the mockups and for contrast, touch target size, small screens and keyboard use.
 - Before `/self-review`, remind the user to run `/security-review` on the milestone branch.
