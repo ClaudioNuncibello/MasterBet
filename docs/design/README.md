@@ -8,6 +8,16 @@ Questa pagina dice cosa disegnare, come consegnarlo e cosa è già stato consegn
 Si disegna solo per il telefono, a circa 390 px di larghezza. La versione per computer la adatta chi
 sviluppa, con lo stesso stile.
 
+## Da dove arrivano i dati
+
+Per vedere le informazioni che l'app dovrà mostrare (squadre, giornate, orari, risultati in set,
+classifiche) si può guardare il sito della FIPAV, nei due gironi del lancio:
+
+- [Serie B maschile, girone H](https://www.federvolley.it/campionati/serie-a-b#home/2026/B/M/H)
+- [Serie B2 femminile, girone L](https://www.federvolley.it/campionati/serie-a-b#home/2026/B2/F/L)
+
+Serve come riferimento per i contenuti, non per lo stile: grafica e loghi non vanno ripresi.
+
 ## Regole per tutto
 
 - **Leggibile prima che bello:** è ciò che deve distinguere l'app dalle concorrenti.
@@ -18,25 +28,11 @@ sviluppa, con lo stesso stile.
 - **Elementi da toccare:** almeno 44x44 px.
 - **Mai solo il colore per dare un'informazione:** giusto e sbagliato hanno anche un'icona o un testo.
 
-## Come consegnare i file
-
-- **Logo, icone e parti singole:** un SVG per elemento, con i testi del logo convertiti in tracciati.
-- **Schermate:** per ognuna un SVG con i testi lasciati come testo, più un PNG per vedere il risultato
-  atteso.
-- **Colori:** in RGB, con il codice esadecimale (per esempio `#1A2B3C`), non in CMYK.
-- **Font:** nome, pesi usati e licenza valida per il web.
-- **Sorgenti** (`.ai`, `.psd` e simili): li conserva il grafico, qui vanno solo i file esportati.
-
-## Cosa disegnare
-
-Le sezioni da 1 a 5 si possono iniziare subito, partendo da brand e stile di base. Le schermate
-(sezione 6) aspettano il via, una alla volta.
 
 ### 1. Brand
 
 - [ ] Logo completo, simbolo più nome
 - [ ] Solo simbolo
-- [ ] Versione a un colore, chiara e scura
 - [ ] Icona dell'app: quadrata, 1024x1024 px, senza angoli arrotondati, con il disegno lontano dai bordi
   perché ogni telefono la ritaglia a modo suo
 - [ ] Icona piccola per la scheda del browser, leggibile a 32 px
@@ -44,30 +40,24 @@ Le sezioni da 1 a 5 si possono iniziare subito, partendo da brand e stile di bas
 
 ### 2. Stile di base
 
-Solo tema chiaro: quello scuro non serve al lancio.
+Solo tema chiaro: quello scuro per adesso puoi anche non farlo per il lancio.
 
 - [ ] Colori principali, sfondi, testi e bordi
 - [ ] Colori di significato: giusto, sbagliato, in attesa, avviso, errore
-- [ ] Font, con dimensioni e pesi per titoli, testo, note e numeri (risultati e punti)
-- [ ] Spaziature, angoli arrotondati, ombre
+- [ ] Font, con dimensioni e pesi per tutti i testi in app, mi raccomando font con licenze utilizzabili.
 
 ### 3. Elementi del sito
 
-Ogni elemento da toccare va disegnato normale, premuto e disattivato.
-
-- [ ] Pulsante principale, secondario, di eliminazione; versione in caricamento
+- [ ] Pulsante principale, secondario, di eliminazione
 - [ ] Campo di testo: vuoto, compilato, con errore
 - [ ] Interruttore, casella di spunta, menu di scelta
-- [ ] Barra in alto e barra di navigazione in basso, con la voce attiva
+- [ ] Barra di navigazione
 - [ ] Selettore di girone e di giornata
 - [ ] Scheda partita: da giocare, in attesa del risultato ufficiale, conclusa
 - [ ] Selettore del pronostico: i sei risultati possibili, da 3-0 a 0-3
 - [ ] Esito del pronostico: risultato esatto, solo squadra vincente, sbagliato
 - [ ] Tempo rimasto alla chiusura dei pronostici
 - [ ] Riga di classifica: normale, la mia, prime tre posizioni
-- [ ] Scheda di una lega
-- [ ] Etichette di stato, messaggio di conferma, messaggio di errore, finestra di dialogo
-- [ ] Segnaposto di caricamento
 
 Il pulsante "Accedi con Google" non si disegna: si usa quello ufficiale.
 
@@ -88,12 +78,10 @@ Una sola famiglia, con lo stesso spessore.
 
 ### 6. Schermate
 
-Elenco provvisorio: contenuti e priorità si decidono con la roadmap.
-
+Elenco provvisorio: contenuti e priorità si decidono in seguito.
+- [ ] Home
 - [ ] Accesso
 - [ ] Creazione del profilo: nickname e avatar
-- [ ] App in prova, per chi non è ancora invitato
-- [ ] Home
 - [ ] Calendario e risultati del girone
 - [ ] Classifica del girone
 - [ ] Dettaglio della partita
@@ -111,31 +99,3 @@ Elenco provvisorio: contenuti e priorità si decidono con la roadmap.
 
 Per ogni schermata servono gli stati che la riguardano: normale, vuota, in caricamento, errore. Provare
 sempre nomi di squadra e nickname molto lunghi.
-
-Più avanti: commenti, pagine squadra, amministrazione.
-
-## Materiale consegnato
-
-Ogni file aggiunto in questa cartella va elencato qui.
-
-### Stile di base
-
-Valori esatti di colori, font e spaziature.
-
-| Elemento | Valore | Dove si usa |
-|---|---|---|
-
-### Parti singole
-
-Logo, icona dell'app, pulsanti, campi, schede, barra di navigazione. Logo e icone in SVG.
-
-| File | Cos'è | Dove si usa |
-|---|---|---|
-
-### Schermate pronte
-
-Una riga per ogni stato della schermata: normale, vuota, in caricamento, errore. Si costruiscono solo le
-schermate con la data di approvazione.
-
-| File | Schermata | Stato mostrato | Approvata il |
-|---|---|---|---|
